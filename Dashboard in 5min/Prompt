@@ -1,0 +1,10 @@
+Connect to my Google Drive and open the file Personal_Finance_Tracker.xlsx.
+Read all the sheets, then build me an interactive 2-page dashboard as an artifact.
+
+Page 1 – Cashflow: KPI cards for total income, total expenses and savings
+rate; a monthly income-vs-expenses chart; and a spend-by-category breakdown.
+
+Page 2 – Wealth: net worth, balance per account, and total investment value
+with gains.
+
+Use a purple-and-black theme and add a month filter. Keep it clean and easy to read.
